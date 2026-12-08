@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "description": "Raw laboratory input examples; calculate and attach in the workbench. Full import uses synthetic-project.json schema.",
+  "cbr": {
+    "condition": "soaked",
+    "method": "training-2.5",
+    "reference25": 13.44,
+    "reference5": 20.16,
+    "points": [
+      {
+        "x": 0,
+        "y": 0
+      },
+      {
+        "x": 2.5,
+        "y": 1.344
+      },
+      {
+        "x": 5,
+        "y": 1.6128
+      }
+    ]
+  },
+  "proctor": [
+    {
+      "w": 6,
+      "empty": 4,
+      "wet": 5.908,
+      "volume": 0.001
+    },
+    {
+      "w": 8,
+      "empty": 4,
+      "wet": 6.106,
+      "volume": 0.001
+    },
+    {
+      "w": 10,
+      "empty": 4,
+      "wet": 6.2,
+      "volume": 0.001
+    },
+    {
+      "w": 12,
+      "empty": 4,
+      "wet": 6.184,
+      "volume": 0.001
+    },
+    {
+      "w": 14,
+      "empty": 4,
+      "wet": 6.052,
+      "volume": 0.001
+    }
+  ],
+  "sieve": {
+    "original": 1000,
+    "rows": [
+      {
+        "sieve": 20,
+        "mass": 0
+      },
+      {
+        "sieve": 10,
+        "mass": 200
+      },
+      {
+        "sieve": 4.75,
+        "mass": 300
+      },
+      {
+        "sieve": 2.36,
+        "mass": 250
+      },
+      {
+        "sieve": 0.075,
+        "mass": 200
+      },
+      {
+        "sieve": null,
+        "mass": 50
+      }
+    ]
+  }
+}

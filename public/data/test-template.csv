@@ -1,0 +1,2 @@
+test_id,lot_id,chainage_m,carriageway,layer,test_type,test_date,value,unit,material_id,method_ref,source
+USER-001,L-SUB-01,25,L,Subgrade,CBR,2026-11-20,10,percent,SOIL-A,training,Borrow area A
