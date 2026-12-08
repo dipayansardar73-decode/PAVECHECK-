@@ -1,0 +1,83 @@
+{
+  "moisture": {
+    "water": 12,
+    "dry": 120,
+    "value": 10
+  },
+  "density": {
+    "bulk": 2090,
+    "dry": 1899.9999999999998,
+    "mdd": 2000,
+    "value": 94.99999999999999,
+    "review": false
+  },
+  "sand": {
+    "holeMass": 1.5,
+    "volume": 0.001,
+    "bulk": 2090,
+    "dry": 1899.9999999999998,
+    "mdd": 2000,
+    "value": 94.99999999999999,
+    "review": false
+  },
+  "proctor": {
+    "points": [
+      {
+        "x": 6,
+        "y": 1800.0000000000002
+      },
+      {
+        "x": 8,
+        "y": 1949.9999999999998
+      },
+      {
+        "x": 10,
+        "y": 1999.9999999999998
+      },
+      {
+        "x": 12,
+        "y": 1949.9999999999998
+      },
+      {
+        "x": 14,
+        "y": 1799.9999999999993
+      }
+    ],
+    "observed": {
+      "x": 10,
+      "y": 1999.9999999999998
+    },
+    "fitted": {
+      "x": 10,
+      "y": 2000
+    },
+    "note": "Three-point local quadratic interpolation, bounded by measured neighbours."
+  },
+  "cbr": {
+    "c25": 10,
+    "c5": 8,
+    "value": 10,
+    "review": false,
+    "note": "Adoption requires the selected documented procedure."
+  },
+  "shape": {
+    "fi": 18,
+    "ei": 9,
+    "combined": 27,
+    "denominator": 1000
+  },
+  "absorption": 2.5,
+  "impact": 20,
+  "crushing": 23.333333333333332,
+  "abrasion": 20,
+  "cube": {
+    "value": 30,
+    "age": 28,
+    "area": 22500
+  },
+  "stats": {
+    "n": 3,
+    "mean": 30,
+    "sd": 2
+  }
+}
